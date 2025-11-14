@@ -28,6 +28,8 @@ from nnunet.paths import *
 from nnunet.preprocessing.cropping import get_case_identifier_from_npz
 from nnunet.training.model_restore import recursive_find_python_class
 
+from datetime import datetime
+import errno
 
 class ExperimentPlanner(object):
     def __init__(self, folder_with_cropped_data, preprocessed_output_folder):
@@ -421,28 +423,103 @@ class ExperimentPlanner(object):
             properties['use_nonzero_mask_for_norm'] = self.plans['use_mask_for_norm']
             self.save_properties_of_cropped(case_identifier, properties)
 
+    # def run_preprocessing(self, num_threads):
+    #     if os.path.isdir(join(self.preprocessed_output_folder, "gt_segmentations")):
+    #         shutil.rmtree(join(self.preprocessed_output_folder, "gt_segmentations"))
+    #     shutil.copytree(join(self.folder_with_cropped_data, "gt_segmentations"),
+    #                     join(self.preprocessed_output_folder, "gt_segmentations"))
+    #     normalization_schemes = self.plans['normalization_schemes']
+    #     use_nonzero_mask_for_normalization = self.plans['use_mask_for_norm']
+    #     intensityproperties = self.plans['dataset_properties']['intensityproperties']
+    #     preprocessor_class = recursive_find_python_class([join(nnunet.__path__[0], "preprocessing")],
+    #                                                      self.preprocessor_name, current_module="nnunet.preprocessing")
+    #     assert preprocessor_class is not None
+    #     preprocessor = preprocessor_class(normalization_schemes, use_nonzero_mask_for_normalization,
+    #                                      self.transpose_forward,
+    #                                       intensityproperties)
+    #     target_spacings = [i["current_spacing"] for i in self.plans_per_stage.values()]
+    #     if self.plans['num_stages'] > 1 and not isinstance(num_threads, (list, tuple)):
+    #         num_threads = (default_num_threads, num_threads)
+    #     elif self.plans['num_stages'] == 1 and isinstance(num_threads, (list, tuple)):
+    #         num_threads = num_threads[-1]
+    #     preprocessor.run(target_spacings, self.folder_with_cropped_data, self.preprocessed_output_folder,
+    #                      self.plans['data_identifier'], num_threads)
+    def _merge_copytree(src, dst):
+        """
+        逐文件覆盖式拷贝：dst 已存在也没关系，同名文件会被 copy2 覆盖。
+        """
+        os.makedirs(dst, exist_ok=True)
+        for root, dirs, files in os.walk(src):
+            rel = os.path.relpath(root, src)
+            out_root = os.path.join(dst, rel) if rel != "." else dst
+            os.makedirs(out_root, exist_ok=True)
+            for f in files:
+                src_f = os.path.join(root, f)
+                dst_f = os.path.join(out_root, f)
+                try:
+                    # 覆盖写入（不需要先 unlink）
+                    shutil.copy2(src_f, dst_f)
+                except Exception as ee:
+                    print(f"[warn] copy2 failed: {src_f} -> {dst_f}: {ee}")
+
     def run_preprocessing(self, num_threads):
-        if os.path.isdir(join(self.preprocessed_output_folder, "gt_segmentations")):
-            shutil.rmtree(join(self.preprocessed_output_folder, "gt_segmentations"))
-        shutil.copytree(join(self.folder_with_cropped_data, "gt_segmentations"),
-                        join(self.preprocessed_output_folder, "gt_segmentations"))
+        src_gt = join(self.folder_with_cropped_data, "gt_segmentations")
+        dst_gt = join(self.preprocessed_output_folder, "gt_segmentations")
+
+        # 1) 优先按原流程：删除后再完整拷贝
+        try:
+            if os.path.isdir(dst_gt):
+                shutil.rmtree(dst_gt)  # 可能因无删除权限失败
+            shutil.copytree(src_gt, dst_gt)  # 目标必须不存在
+        except Exception as e:
+            print(f"[warn] replacing gt_segmentations failed: {e}")
+
+            # 2) Fallback A：不删，直接合并覆盖（允许目标已存在）
+            try:
+                # Python 3.8+ 可直接用 dirs_exist_ok=True
+                try:
+                    shutil.copytree(src_gt, dst_gt, dirs_exist_ok=True)
+                except TypeError:
+                    # 旧 Python 版本没有 dirs_exist_ok，用手写 merge
+                    _merge_copytree(src_gt, dst_gt)
+            except Exception as e2:
+                print(f"[warn] merge copy failed: {e2}")
+
+                # 3) Fallback B：把旧目标改名到 *_stale_时间戳，重新完整拷贝
+                ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+                stale = dst_gt + f"_stale_{ts}"
+                try:
+                    os.rename(dst_gt, stale)
+                    shutil.copytree(src_gt, dst_gt)
+                    print(f"[info] old gt_segmentations moved to {stale}")
+                except Exception as e3:
+                    # 最后的兜底：保证至少有 dst 目录可读
+                    print(f"[warn] rename+fresh copy failed: {e3}")
+                    os.makedirs(dst_gt, exist_ok=True)
+                    _merge_copytree(src_gt, dst_gt)
+
+        # ===== 原逻辑保持不变 =====
         normalization_schemes = self.plans['normalization_schemes']
         use_nonzero_mask_for_normalization = self.plans['use_mask_for_norm']
         intensityproperties = self.plans['dataset_properties']['intensityproperties']
-        preprocessor_class = recursive_find_python_class([join(nnunet.__path__[0], "preprocessing")],
-                                                         self.preprocessor_name, current_module="nnunet.preprocessing")
+        preprocessor_class = recursive_find_python_class(
+            [join(nnunet.__path__[0], "preprocessing")],
+            self.preprocessor_name, current_module="nnunet.preprocessing"
+        )
         assert preprocessor_class is not None
-        preprocessor = preprocessor_class(normalization_schemes, use_nonzero_mask_for_normalization,
-                                         self.transpose_forward,
-                                          intensityproperties)
+        preprocessor = preprocessor_class(
+            normalization_schemes, use_nonzero_mask_for_normalization,
+            self.transpose_forward, intensityproperties
+        )
         target_spacings = [i["current_spacing"] for i in self.plans_per_stage.values()]
         if self.plans['num_stages'] > 1 and not isinstance(num_threads, (list, tuple)):
             num_threads = (default_num_threads, num_threads)
         elif self.plans['num_stages'] == 1 and isinstance(num_threads, (list, tuple)):
             num_threads = num_threads[-1]
-        preprocessor.run(target_spacings, self.folder_with_cropped_data, self.preprocessed_output_folder,
-                         self.plans['data_identifier'], num_threads)
-
+        preprocessor.run(
+            target_spacings, self.folder_with_cropped_data, self.preprocessed_output_folder,
+            self.plans['data_identifier'], num_threads
+        )
 
 if __name__ == "__main__":
     import argparse

@@ -92,6 +92,14 @@ def main():
                         help='path to nnU-Net checkpoint file to be used as pretrained model (use .model '
                              'file, for example model_final_checkpoint.model). Will only be used when actually training. '
                              'Optional. Beta. Use with caution.')
+    # 在 parser 里添加参数
+    parser.add_argument("--unlabeled_data", type=str, default=None,
+                        help="(可选) 无标签数据所在的预处理目录（若你用目录扫描）")
+    parser.add_argument("--unlabeled_list", type=str, default=None,
+                        help="(可选) 无标签 case id 的 txt，每行一个 id（不带后缀）")
+    parser.add_argument("--unlabeled_preprocessed_dir", type=str, default=None,
+        help="无标签 .npz 所在目录，例如 .../nnUNet_preprocessed_new/Task901_BrainTumourUnlab/nnUNetData_plans_v2.1_stage0")
+
 
     args = parser.parse_args()
 
@@ -150,11 +158,24 @@ def main():
     else:
         assert issubclass(trainer_class,
                           nnUNetTrainer), "network_trainer was found but is not derived from nnUNetTrainer"
-
+    # 使用无标签数据
+    unlabeled_data_path = args.unlabeled_data
     trainer = trainer_class(plans_file, fold, output_folder=output_folder_name, dataset_directory=dataset_directory,
                             batch_dice=batch_dice, stage=stage, unpack_data=decompress_data,
                             deterministic=deterministic,
-                            fp16=run_mixed_precision)
+                            fp16=run_mixed_precision
+                            )
+    ################新加的#################
+    # 读取无标签列表到 trainer
+    trainer.unlabeled_keys = None
+    if args.unlabeled_list is not None and os.path.isfile(args.unlabeled_list):
+        with open(args.unlabeled_list, "r") as f:
+            trainer.unlabeled_keys = [ln.strip() for ln in f if ln.strip()]
+    trainer.unlabeled_preprocessed_dir = args.unlabeled_preprocessed_dir
+    # # 可选：给 trainer 传入预处理目录（如果你需要扫描）
+    # trainer.unlabeled_data_dir = args.unlabeled_data
+
+
     if args.disable_saving:
         trainer.save_final_checkpoint = False # whether or not to save the final checkpoint
         trainer.save_best_checkpoint = False  # whether or not to save the best checkpoint according to

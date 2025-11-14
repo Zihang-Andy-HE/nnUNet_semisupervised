@@ -1,0 +1,5 @@
+/public/home/shenninggroup/zhhe/nnUNet/nnunet/training/network_training/network_trainer.py:404: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.amp_grad_scaler = GradScaler()
+/public/home/shenninggroup/zhhe/nnUNet/nnunet/training/network_training/nnUNetTrainerV2.py:246: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+slurmstepd: error: *** JOB 111485 ON gpu01 CANCELLED AT 2025-03-10T15:15:51 ***

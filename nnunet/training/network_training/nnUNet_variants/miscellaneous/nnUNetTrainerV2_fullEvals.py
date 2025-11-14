@@ -18,7 +18,7 @@ from time import time
 import numpy as np
 import torch
 from nnunet.configuration import default_num_threads
-from nnunet.inference.segmentation_export import save_segmentation_nifti_from_softmax
+from nnunet.inference.segmentation_export_cp1 import save_segmentation_nifti_from_softmax
 from nnunet.training.network_training.nnUNetTrainerV2 import nnUNetTrainerV2
 from batchgenerators.utilities.file_and_folder_operations import *
 from nnunet.evaluation.region_based_evaluation import evaluate_regions, get_brats_regions

@@ -18,7 +18,7 @@ import numpy as np
 from batchgenerators.utilities.file_and_folder_operations import *
 from nnunet.configuration import default_num_threads
 from nnunet.evaluation.evaluator import aggregate_scores
-from nnunet.inference.segmentation_export import save_segmentation_nifti_from_softmax
+from nnunet.inference.segmentation_export_cp1 import save_segmentation_nifti_from_softmax
 from nnunet.paths import network_training_output_dir, preprocessing_output_dir
 from nnunet.postprocessing.connected_components import determine_postprocessing
 

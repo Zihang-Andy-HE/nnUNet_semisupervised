@@ -24,7 +24,7 @@ from nnunet.evaluation.evaluator import aggregate_scores
 from nnunet.training.network_training.nnUNetTrainer import nnUNetTrainer
 from nnunet.network_architecture.neural_network import SegmentationNetwork
 from nnunet.paths import network_training_output_dir
-from nnunet.inference.segmentation_export import save_segmentation_nifti_from_softmax
+from nnunet.inference.segmentation_export_cp1 import save_segmentation_nifti_from_softmax
 from batchgenerators.utilities.file_and_folder_operations import *
 import numpy as np
 from nnunet.utilities.one_hot_encoding import to_one_hot

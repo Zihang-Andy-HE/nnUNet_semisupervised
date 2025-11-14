@@ -4,8 +4,8 @@ from multiprocessing import Pool
 import numpy as np
 import torch
 from batchgenerators.utilities.file_and_folder_operations import *
-from nnunet.inference.predict import preprocess_multithreaded
-from nnunet.inference.segmentation_export import save_segmentation_nifti_from_softmax
+from nnunet.inference.predict_cp1 import preprocess_multithreaded
+from nnunet.inference.segmentation_export_cp1 import save_segmentation_nifti_from_softmax
 from nnunet.postprocessing.connected_components import load_postprocessing, load_remove_save
 from nnunet.training.model_restore import load_model_and_checkpoint_files
 from torch import cuda

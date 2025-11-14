@@ -1,0 +1,22 @@
+{
+    "dc_per_class_pp_all": {
+        "1": 0.7213476108050005,
+        "2": 0.615046013907147,
+        "3": 0.7305357659268016
+    },
+    "dc_per_class_pp_per_class": {
+        "1": 0.7211710856547058,
+        "2": 0.5909162228666381,
+        "3": 0.7157235821311358
+    },
+    "dc_per_class_raw": {
+        "1": 0.724960599992015,
+        "2": 0.6167938369159931,
+        "3": 0.7350481482519798
+    },
+    "for_which_classes": [],
+    "min_valid_object_sizes": "None",
+    "num_samples": 97,
+    "validation_final": "validation_raw_postprocessed",
+    "validation_raw": "validation_raw"
+}

@@ -23,7 +23,7 @@ from nnunet.training.dataloading.dataset_loading import DataLoader3D, unpack_dat
 from nnunet.evaluation.evaluator import aggregate_scores
 from nnunet.network_architecture.neural_network import SegmentationNetwork
 from nnunet.paths import network_training_output_dir
-from nnunet.inference.segmentation_export import save_segmentation_nifti_from_softmax
+from nnunet.inference.segmentation_export_cp1 import save_segmentation_nifti_from_softmax
 from batchgenerators.utilities.file_and_folder_operations import *
 import numpy as np
 from nnunet.training.loss_functions.deep_supervision import MultipleOutputLoss2

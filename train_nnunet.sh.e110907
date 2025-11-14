@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/public/home/shenninggroup/zhhe/.conda/envs/mri/bin/nnUNet_train", line 33, in <module>
+    sys.exit(load_entry_point('nnunet', 'console_scripts', 'nnUNet_train')())
+  File "/public/home/shenninggroup/zhhe/nnUNet/nnunet/run/run_training.py", line 140, in main
+    trainer_class = get_default_configuration(network, task, network_trainer, plans_identifier)
+  File "/public/home/shenninggroup/zhhe/nnUNet/nnunet/run/default_configuration.py", line 47, in get_default_configuration
+    plans = load_pickle(plans_file)
+  File "/public/home/shenninggroup/zhhe/.conda/envs/mri/lib/python3.10/site-packages/batchgenerators/utilities/file_and_folder_operations.py", line 92, in load_pickle
+    with open(file, mode) as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_preprocessed/Task001_BrainTumour/nnUNetPlansv2.1_plans_3D.pkl'

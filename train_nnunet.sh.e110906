@@ -1,0 +1,9 @@
+usage: nnUNet_train [-h] [-val] [-c] [-p P] [--use_compressed_data]
+                    [--deterministic] [--npz] [--find_lr] [--valbest] [--fp32]
+                    [--val_folder VAL_FOLDER] [--disable_saving]
+                    [--disable_postprocessing_on_folds]
+                    [--disable_validation_inference] [--val_disable_overwrite]
+                    [--disable_next_stage_pred]
+                    [-pretrained_weights PRETRAINED_WEIGHTS]
+                    network network_trainer task fold
+nnUNet_train: error: unrecognized arguments: —npz

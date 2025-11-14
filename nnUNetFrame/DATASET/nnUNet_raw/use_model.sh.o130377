@@ -1,0 +1,1219 @@
+
+
+Please cite the following paper when using nnUNet:
+
+Isensee, F., Jaeger, P.F., Kohl, S.A.A. et al. "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation." Nat Methods (2020). https://doi.org/10.1038/s41592-020-01008-z
+
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/MIC-DKFZ/nnUNet
+
+using model stored in  /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_trained_models/nnUNet/3d_fullres/Task001_BrainTumour/nnUNetTrainerV2__nnUNetPlansv2.1
+This model expects 1 input modalities for each image
+Found 56 unique case ids, here are some examples: ['LIU_HONG_XIU_zscore' 'CUI_JIA_ZHEN_zscore' 'CHU_HE_TING_zscore'
+ 'HANG_RUI_JIE_zscore' 'CHEN_ZI_WU_zscore' 'CAO_WEI_LI_zscore'
+ 'YAN_GUANG_LIE_zscore' 'CHU_HE_TING_zscore' 'MA_JIN_RONG_zscore'
+ 'MIAO_GUANG_MEI_zscore']
+If they don't look right, make sure to double check your filenames. They must end with _0000.nii.gz etc
+number of cases: 56
+number of cases that still need to be predicted: 56
+emptying cuda cache
+loading parameters for folds, [0]
+using the following model files:  ['/public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_trained_models/nnUNet/3d_fullres/Task001_BrainTumour/nnUNetTrainerV2__nnUNetPlansv2.1/fold_0/model_final_checkpoint.model']
+starting preprocessing generator
+starting prediction...
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHENG_HONG_AN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 18, 240, 240) after crop: (1, 18, 240, 240) spacing: [7.         1.00010669 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.        , 1.00010669, 1.00010669]), 'spacing_transposed': array([7.        , 1.00010669, 1.00010669]), 'data.shape (data is transposed)': (1, 18, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 126, 240, 240)} 
+
+(1, 126, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_LI_XING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99998999 1.00010681 1.00010681] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99998999, 1.00010681, 1.00010681]), 'spacing_transposed': array([5.99998999, 1.00010681, 1.00010681]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/HANG_RUI_JIE_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99997377 1.00010693 1.00010657] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99997377, 1.00010693, 1.00010657]), 'spacing_transposed': array([5.99997377, 1.00010693, 1.00010657]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_BAO_QUAN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.50001955 1.00010633 1.00010693] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.50001955, 1.00010633, 1.00010693]), 'spacing_transposed': array([6.50001955, 1.00010633, 1.00010693]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 130, 240, 240)} 
+
+(1, 130, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_WEN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MENG_QING_KE_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000191 1.00010693 1.00010657] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000191, 1.00010693, 1.00010657]), 'spacing_transposed': array([7.00000191, 1.00010693, 1.00010657]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SUN_GUANG_AN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 24, 240, 240) after crop: (1, 24, 240, 240) spacing: [6.5        0.91666669 0.91666669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5       , 0.91666669, 0.91666669]), 'spacing_transposed': array([6.5       , 0.91666669, 0.91666669]), 'data.shape (data is transposed)': (1, 24, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 156, 220, 220)} 
+
+(1, 156, 220, 220)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_YU_FENG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000048 1.00010705 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000048, 1.00010705, 1.00010669]), 'spacing_transposed': array([7.00000048, 1.00010705, 1.00010669]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/YUAN_XUE_WEI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [6.00001574 1.00010657 1.0001061 ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.00001574, 1.00010657, 1.0001061 ]), 'spacing_transposed': array([6.00001574, 1.00010657, 1.0001061 ]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+This worker has ended successfully, no errors to report
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_JUN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 23, 240, 240) after crop: (1, 23, 240, 240) spacing: [6.49998999 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.49998999, 1.        , 1.        ]), 'spacing_transposed': array([6.49998999, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 23, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 149, 240, 240)} 
+
+(1, 149, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/DING_HONG_ZHONG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/JIANG_YU_FENG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000095 1.00010681 1.00010633] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000095, 1.00010681, 1.00010633]), 'spacing_transposed': array([7.00000095, 1.00010681, 1.00010633]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_HONG_XIU_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.99999523 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99999523, 1.        , 1.        ]), 'spacing_transposed': array([6.99999523, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_XU_CHUN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99999094 1.08330619 1.08330655] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99999094, 1.08330619, 1.08330655]), 'spacing_transposed': array([5.99999094, 1.08330619, 1.08330655]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 260, 260)} 
+
+(1, 150, 260, 260)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/QU_SHU_LAN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.99998808 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99998808, 1.        , 1.        ]), 'spacing_transposed': array([6.99998808, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_CHANG_ZONG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 22, 240, 240) after crop: (1, 22, 240, 240) spacing: [6.99999857 1.00010705 1.00010622] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99999857, 1.00010705, 1.00010622]), 'spacing_transposed': array([6.99999857, 1.00010705, 1.00010622]), 'data.shape (data is transposed)': (1, 22, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 154, 240, 240)} 
+
+(1, 154, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WU_MAN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99999285 1.00010622 1.00010693] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99999285, 1.00010622, 1.00010693]), 'spacing_transposed': array([5.99999285, 1.00010622, 1.00010693]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_HUAN_ZHI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.50000715 1.00010633 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.50000715, 1.00010633, 1.00010669]), 'spacing_transposed': array([5.50000715, 1.00010633, 1.00010669]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 138, 240, 240)} 
+
+(1, 138, 240, 240)
+This worker has ended successfully, no errors to report
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_CHENG_YUN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 23, 240, 240) after crop: (1, 23, 240, 240) spacing: [6.50000143 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.50000143, 1.        , 1.        ]), 'spacing_transposed': array([6.50000143, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 23, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_ZHAO_YU_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99998093 1.00010657 1.00010622] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99998093, 1.00010657, 1.00010622]), 'spacing_transposed': array([5.99998093, 1.00010657, 1.00010622]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/HAN_ZHEN_YING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 21, 240, 240) after crop: (1, 21, 240, 240) spacing: [6.50000668 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.50000668, 1.        , 1.        ]), 'spacing_transposed': array([6.50000668, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 21, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 137, 240, 240)} 
+
+(1, 137, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_DE_XING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99997759 1.08330667 1.08330691] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99997759, 1.08330667, 1.08330691]), 'spacing_transposed': array([5.99997759, 1.08330667, 1.08330691]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 260, 260)} 
+
+(1, 150, 260, 260)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_XIU_YING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.49999762 1.25002623 1.25002718] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.49999762, 1.25002623, 1.25002718]), 'spacing_transposed': array([5.49999762, 1.25002623, 1.25002718]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 137, 300, 300)} 
+
+(1, 137, 300, 300)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MIAO_GUANG_MEI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.49999905 1.00010681 1.00010657] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.49999905, 1.00010681, 1.00010657]), 'spacing_transposed': array([5.49999905, 1.00010681, 1.00010657]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 137, 240, 240)} 
+
+(1, 137, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SUN_GUAN_MI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00001049 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00001049, 1.        , 1.        ]), 'spacing_transposed': array([7.00001049, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WAN_DIAN_HUA_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [6.00000525 1.08330643 1.08330679] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.00000525, 1.08330643, 1.08330679]), 'spacing_transposed': array([6.00000525, 1.08330643, 1.08330679]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 260, 260)} 
+
+(1, 150, 260, 260)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_CHUN_HUA_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 15, 240, 240) after crop: (1, 15, 240, 240) spacing: [7.99999571 1.00010622 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.99999571, 1.00010622, 1.00010669]), 'spacing_transposed': array([7.99999571, 1.00010622, 1.00010669]), 'data.shape (data is transposed)': (1, 15, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 120, 240, 240)} 
+
+(1, 120, 240, 240)
+This worker has ended successfully, no errors to report
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_ZI_WU_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 22, 240, 240) after crop: (1, 22, 240, 240) spacing: [6.99999094 1.00010669 1.00010633] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99999094, 1.00010669, 1.00010633]), 'spacing_transposed': array([6.99999094, 1.00010669, 1.00010633]), 'data.shape (data is transposed)': (1, 22, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 154, 240, 240)} 
+
+(1, 154, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/GAO_SHUN_LI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/JIA_SU_MING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_CHUN_HUA_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000858 1.00010705 1.00010705] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000858, 1.00010705, 1.00010705]), 'spacing_transposed': array([7.00000858, 1.00010705, 1.00010705]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LV_RONG_FENG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 18, 240, 240) after crop: (1, 18, 240, 240) spacing: [6.99998665 1.00010669 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99998665, 1.00010669, 1.00010669]), 'spacing_transposed': array([6.99998665, 1.00010669, 1.00010669]), 'data.shape (data is transposed)': (1, 18, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 126, 240, 240)} 
+
+(1, 126, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SHI_XIANG_LING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 24, 240, 240) after crop: (1, 24, 240, 240) spacing: [6.5        0.91666669 0.91666669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5       , 0.91666669, 0.91666669]), 'spacing_transposed': array([6.5       , 0.91666669, 0.91666669]), 'data.shape (data is transposed)': (1, 24, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 156, 220, 220)} 
+
+(1, 156, 220, 220)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_LIN_HUA_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WU_SHAO_YUN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000525 1.00010669 1.00010633] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000525, 1.00010669, 1.00010633]), 'spacing_transposed': array([7.00000525, 1.00010669, 1.00010633]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_JIN_YING_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 24, 240, 240) after crop: (1, 24, 240, 240) spacing: [6.5        0.91666669 0.91666669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5       , 0.91666669, 0.91666669]), 'spacing_transposed': array([6.5       , 0.91666669, 0.91666669]), 'data.shape (data is transposed)': (1, 24, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 156, 220, 220)} 
+
+(1, 156, 220, 220)
+This worker has ended successfully, no errors to report
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHENG_CHUN_SHENG_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_JIA_ZHEN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.0000248  1.00010657 1.00010693] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.0000248 , 1.00010657, 1.00010693]), 'spacing_transposed': array([7.0000248 , 1.00010657, 1.00010693]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/GUO_XIU_FEN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.99997282 1.00010693 1.00010622] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.99997282, 1.00010693, 1.00010622]), 'spacing_transposed': array([5.99997282, 1.00010693, 1.00010622]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 150, 240, 240)} 
+
+(1, 150, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LAO_JIN_SHUI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 164, 240, 240) after crop: (1, 164, 240, 240) spacing: [1.         1.00010669 1.00010669] 
+
+no resampling necessary
+no resampling necessary
+before: {'spacing': array([1.        , 1.00010669, 1.00010669]), 'spacing_transposed': array([1.        , 1.00010669, 1.00010669]), 'data.shape (data is transposed)': (1, 164, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 164, 240, 240)} 
+
+(1, 164, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_RU_HE_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [7.00000095 1.00010705 1.00010645] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([7.00000095, 1.00010705, 1.00010645]), 'spacing_transposed': array([7.00000095, 1.00010705, 1.00010645]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 140, 240, 240)} 
+
+(1, 140, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MA_XIU_ZHI_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 20, 240, 240) after crop: (1, 20, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 20, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 132, 230, 230)} 
+
+(1, 132, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SONG_SHU_XIA_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 25, 240, 240) after crop: (1, 25, 240, 240) spacing: [5.49997902 1.00010693 1.00010693] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([5.49997902, 1.00010693, 1.00010693]), 'spacing_transposed': array([5.49997902, 1.00010693, 1.00010693]), 'data.shape (data is transposed)': (1, 25, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 137, 240, 240)} 
+
+(1, 137, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_YU_CHUN_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 22, 240, 240) after crop: (1, 22, 240, 240) spacing: [6.5999999  0.95833331 0.95833331] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.5999999 , 0.95833331, 0.95833331]), 'spacing_transposed': array([6.5999999 , 0.95833331, 0.95833331]), 'data.shape (data is transposed)': (1, 22, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 145, 230, 230)} 
+
+(1, 145, 230, 230)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/YAN_GUANG_LIE_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 17, 240, 240) after crop: (1, 17, 240, 240) spacing: [6.99999666 1.00010693 1.00010669] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.99999666, 1.00010693, 1.00010669]), 'spacing_transposed': array([6.99999666, 1.00010693, 1.00010669]), 'data.shape (data is transposed)': (1, 17, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 119, 240, 240)} 
+
+(1, 119, 240, 240)
+preprocessing /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHAO_MING_JIE_zscore.nii.gz
+using preprocessor GenericPreprocessor
+before crop: (1, 21, 240, 240) after crop: (1, 21, 240, 240) spacing: [6.50000143 1.         1.        ] 
+
+separate z, order in z is 0 order inplane is 3
+separate z, order in z is 0 order inplane is 1
+before: {'spacing': array([6.50000143, 1.        , 1.        ]), 'spacing_transposed': array([6.50000143, 1.        , 1.        ]), 'data.shape (data is transposed)': (1, 21, 240, 240)} 
+after:  {'spacing': array([1., 1., 1.]), 'data.shape (data is resampled)': (1, 137, 240, 240)} 
+
+(1, 137, 240, 240)
+This worker has ended successfully, no errors to report
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+no resampling necessary
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+force_separate_z: None interpolation order: 1
+separate z: True lowres axis [0]
+separate z, order in z is 0 order inplane is 1
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHENG_CHUN_SHENG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+computing Gaussian
+done
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHENG_HONG_AN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CAO_WEI_LI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 143, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 15], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_JUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 149, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 21], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_CHENG_YUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHEN_ZI_WU_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 154, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 26], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_JIA_ZHEN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_LI_XING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CHU_HE_TING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/DING_HONG_ZHONG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/CUI_ZHAO_YU_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/GAO_SHUN_LI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/GUO_XIU_FEN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/HANG_RUI_JIE_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/GUO_SHU_PENG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 156, 235, 235)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 28], [0, 54, 107], [0, 54, 107]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/JIANG_YU_FENG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/HAN_ZHEN_YING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 137, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 9], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/JIA_SU_MING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LAO_JIN_SHUI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 164, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 36], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_BAO_QUAN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 130, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 2], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/JI_JUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 130, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 2], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_HONG_XIU_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LIU_DE_XING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 260, 260)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 44, 88, 132], [0, 44, 88, 132]]
+number of tiles: 32
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_CHUN_HUA_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_RU_HE_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_WEN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_HAN_MEI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 149, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 21], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_XU_CHUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 260, 260)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 44, 88, 132], [0, 44, 88, 132]]
+number of tiles: 32
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LI_XIU_YING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 137, 300, 300)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 9], [0, 57, 115, 172], [0, 57, 115, 172]]
+number of tiles: 32
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/LV_RONG_FENG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MA_XIU_ZHI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MENG_QING_KE_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MA_JIN_RONG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/QU_SHU_LAN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/MIAO_GUANG_MEI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 137, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 9], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SHI_XIANG_LING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 156, 220, 220)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 28], [0, 46, 92], [0, 46, 92]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SONG_SHU_XIA_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 137, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 9], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SUN_GUANG_AN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 156, 220, 220)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 28], [0, 46, 92], [0, 46, 92]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SONG_JIAN_XIN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 149, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 21], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_CHANG_ZONG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 154, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 26], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/SUN_GUAN_MI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_LIN_HUA_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 132, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 4], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_YU_CHUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 145, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 17], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_YU_FENG_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WANG_QUAN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 156, 230, 230)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 28], [0, 51, 102], [0, 51, 102]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WU_MAN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WAN_DIAN_HUA_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 260, 260)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 44, 88, 132], [0, 44, 88, 132]]
+number of tiles: 32
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/WU_SHAO_YUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 140, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 12], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/YAN_GUANG_LIE_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/YUAN_XUE_WEI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/YAN_DIAN_KUI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 150, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 22], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_HUAN_ZHI_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 138, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 10], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_CHUN_HUA_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHANG_JIN_YING_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 156, 220, 220)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 28], [0, 46, 92], [0, 46, 92]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHAO_MING_JIE_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 137, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0, 9], [0, 56, 112], [0, 56, 112]]
+number of tiles: 18
+using precomputed Gaussian
+prediction done
+predicting /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_raw/nnUNet_raw_data/Task001_BrainTumour/inferTs/ZHAN_SHU_JUN_zscore.nii.gz
+debug: mirroring True mirror_axes (0, 1, 2)
+step_size: 0.5
+do mirror: True
+data shape: (1, 128, 240, 240)
+patch size: [128 128 128]
+steps (x, y, and z): [[0], [0, 56, 112], [0, 56, 112]]
+number of tiles: 9
+using precomputed Gaussian
+prediction done
+inference done. Now waiting for the segmentation export to finish...
+WARNING! Cannot run postprocessing because the postprocessing file is missing. Make sure to run consolidate_folds in the output folder of the model first!
+The folder you need to run this in is /public/home/shenninggroup/zhhe/nnUNet/nnUNetFrame/DATASET/nnUNet_trained_models/nnUNet/3d_fullres/Task001_BrainTumour/nnUNetTrainerV2__nnUNetPlansv2.1
